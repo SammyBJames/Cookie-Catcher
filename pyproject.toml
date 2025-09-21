@@ -1,0 +1,10 @@
+[project]
+name = "cookie-catcher"
+version = "0.1.0"
+description = "A simple, lightweight, and containerized web server designed to catch and log cookies for Capture The Flag (CTF) challenges. Perfect for scenarios where you just need to spin up a server quickly to capture data from a target without too much hassle."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.117.1",
+    "hypercorn>=0.17.3",
+]

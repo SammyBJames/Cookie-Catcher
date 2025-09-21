@@ -1,0 +1,8 @@
+---
+services:
+  server:
+    container_name: server
+    ports:
+      - 8000:8000
+    build: .
+    restart: unless-stopped
